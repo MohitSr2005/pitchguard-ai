@@ -1,0 +1,84 @@
+{
+  "revenue_metrics": [
+    {
+      "amount": "200M",
+      "currency": "$",
+      "reporting_period": "2008-‐2011",
+      "metric_type": "REVENUE",
+      "value_status": "ambiguous",
+      "source_slide": 7,
+      "supporting_quotation": "REVENUE\n\n2008-‐2011\n\n10.6M\n\n$20\n\n$200M",
+      "is_ambiguous": true
+    }
+  ],
+  "user_metrics": [],
+  "funding_ask": null,
+  "claims": [
+    {
+      "claim_text": "We take a 10% commission on each transaction.",
+      "source_slide": 7,
+      "supporting_quotation": "We take a 10% commission on each transaction.",
+      "evidence_available_within_deck": [
+        {
+          "source_slide": 7,
+          "quotation": "We take a 10% commission on each transaction."
+        }
+      ],
+      "initial_evidence_assessment": "supported"
+    }
+  ],
+  "extraction_warnings": [],
+  "inconsistency_findings": [],
+  "claim_assessments": [
+    {
+      "claim": "We take a 10% commission on each transaction.",
+      "source_slide": 7,
+      "claim_evidence": "We take a 10% commission on each transaction.",
+      "evidence_status": "unsupported",
+      "supporting_evidence": [],
+      "supporting_slides": [],
+      "explanation": "The deck states a business-model assertion, but no separate, relevant evidence corroborates it.",
+      "severity": "medium"
+    },
+    {
+      "claim": "1st TO MARKET",
+      "source_slide": 10,
+      "claim_evidence": "1st TO MARKET",
+      "evidence_status": "unsupported",
+      "supporting_evidence": [],
+      "supporting_slides": [],
+      "explanation": "The deck states a market leadership or first-to-market claim but provides no relevant market-share or competitor-timing evidence.",
+      "severity": "high"
+    },
+    {
+      "claim": "HOST INCENTIVE",
+      "source_slide": 10,
+      "claim_evidence": "HOST INCENTIVE",
+      "evidence_status": "unsupported",
+      "supporting_evidence": [],
+      "supporting_slides": [],
+      "explanation": "The deck states a host-incentive assertion, but no separate, relevant evidence corroborates it.",
+      "severity": "medium"
+    },
+    {
+      "claim": "EASE OF USE",
+      "source_slide": 10,
+      "claim_evidence": "EASE OF USE",
+      "evidence_status": "unverifiable",
+      "supporting_evidence": [],
+      "supporting_slides": [],
+      "explanation": "This subjective or comparative claim cannot be evaluated from the deck's available measurements or independent comparisons.",
+      "severity": "low"
+    },
+    {
+      "claim": "DESIGN & BRAND",
+      "source_slide": 10,
+      "claim_evidence": "DESIGN & BRAND",
+      "evidence_status": "unverifiable",
+      "supporting_evidence": [],
+      "supporting_slides": [],
+      "explanation": "This subjective or comparative claim cannot be evaluated from the deck's available measurements or independent comparisons.",
+      "severity": "low"
+    }
+  ]
+}

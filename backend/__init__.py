@@ -1,0 +1,1 @@
+"""PitchGuard AI backend package."""
