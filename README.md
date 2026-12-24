@@ -24,19 +24,27 @@ The application extracts key business metrics, identifies potential contradictio
 
 ---
 
-## Application Preview
+## Application Screenshots
 
-PitchGuard AI provides a dashboard for uploading pitch decks and reviewing AI-generated analysis.
+PitchGuard AI features a clean, modern dashboard designed to make startup pitch deck analysis intuitive and easy to understand.
 
-### Dashboard
+### 1. Dashboard
 
-The Streamlit interface provides:
-- PDF upload and analysis.
-- Backend connection status.
-- Financial metric summaries.
-- Claim intelligence.
-- Consistency and risk analysis.
-- Evidence-backed findings.
+The main dashboard provides an overview of PitchGuard AI's capabilities, including financial intelligence, claim verification, and consistency analysis.
+
+![PitchGuard AI Dashboard](docs/screenshots/dashboard.webp.png)
+
+### 2. PDF Upload and Analysis
+
+Upload a startup pitch deck in PDF format and initiate AI-powered analysis. The application extracts document text and evaluates financial metrics and business claims.
+
+![PitchGuard AI PDF Upload](docs/screenshots/pdf-upload.webp.png)
+
+### 3. Financial Metrics and Risk Analysis
+
+Review extracted financial metrics, reporting periods, source slide references, evidence quotations, and potential inconsistencies through the interactive analysis dashboard.
+
+![PitchGuard AI Analysis Results](docs/screenshots/analysis-results.webp.png)
 
 ---
 
@@ -192,6 +200,12 @@ pitchguard-ai/
 │   ├── test_gemini_connectivity.py
 │   └── test_inconsistency_detector.py
 │
+├── docs/
+│   └── screenshots/
+│       ├── dashboard.webp.png
+│       ├── pdf-upload.webp.png
+│       └── analysis-results.webp.png
+│
 ├── sample_data/
 │   └── airbnb_pitch_deck.pdf
 │
@@ -302,6 +316,13 @@ Frontend dashboard:
 `http://localhost:8501`
 
 The frontend communicates with the backend using the `BACKEND_URL` environment variable. Its default value is `http://127.0.0.1:8000`.
+
+To override the backend address for the frontend in PowerShell:
+
+```powershell
+$env:BACKEND_URL = "http://127.0.0.1:8000"
+streamlit run frontend/app.py
+```
 
 ---
 
@@ -503,7 +524,7 @@ python -m compileall -q frontend
 | Backend compilation | Passed |
 | Frontend compilation | Passed |
 
-Gemini requests are mocked during automated testing. The optional real connectivity test is skipped by default.
+Gemini requests are mocked during automated tests. The optional real connectivity test is skipped by default.
 
 To enable it intentionally:
 
